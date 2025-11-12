@@ -2,8 +2,7 @@
 
 A comprehensive guide to installing and setting up Gensyn CodeAssist on Windows using WSL2 and Ubuntu.
 
-Join Our Tg For More Update: [
-](https://t.me/vaivaicrypto)
+Join Our Tg For More Update: [Early Drop🙏](https://t.me/vaivaicrypto)
 
 ## 📋 Prerequisites
 
@@ -24,6 +23,7 @@ After installation, Windows will prompt you to restart. Do so to complete the se
 
 ### 3. Set Up Ubuntu
 After reboot:
+- Insatll ubuntu app From [Microsoft Store](https://apps.microsoft.com/detail/9pdxgncfsczv?hl=en-GB&gl=IN)
 - Ubuntu will launch automatically
 - Create a username and password for your Linux environment
 
